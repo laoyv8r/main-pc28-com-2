@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>加拿大28 · 资料索引与信息整理</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f5f9fc;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            color: #1e2a3a;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        a {
+            color: #0f766e;
+            text-decoration: none;
+            transition: color 0.2s ease;
+            font-weight: 500;
+        }
+
+        a:hover {
+            color: #0d5e57;
+            text-decoration: underline;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ---- Hero ---- */
+        .hero {
+            background: linear-gradient(135deg, #eefbfa 0%, #d1f2eb 100%);
+            border-bottom: 1px solid #b8e2da;
+            padding: 56px 0 48px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.6rem;
+            font-weight: 650;
+            letter-spacing: -0.02em;
+            color: #134e4a;
+            margin-bottom: 12px;
+        }
+
+        .hero .sub {
+            font-size: 1.1rem;
+            color: #2c5f5a;
+            max-width: 680px;
+            margin: 0 auto 8px;
+        }
+
+        .hero .tagline {
+            display: inline-block;
+            background: #ccf0e8;
+            color: #0f5c55;
+            padding: 6px 18px;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-top: 12px;
+            letter-spacing: 0.3px;
+        }
+
+        /* ---- Section base ---- */
+        section {
+            padding: 44px 0;
+            border-bottom: 1px solid #e0edec;
+        }
+
+        section:last-of-type {
+            border-bottom: none;
+        }
+
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: #134e4a;
+            margin-bottom: 20px;
+            border-left: 6px solid #0f766e;
+            padding-left: 16px;
+        }
+
+        .grid-2col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 24px 22px;
+            box-shadow: 0 4px 12px rgba(0, 50, 45, 0.04), 0 1px 3px rgba(0, 30, 25, 0.06);
+            border: 1px solid #d9e9e6;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(15, 118, 110, 0.08);
+        }
+
+        .card h3 {
+            font-size: 1.15rem;
+            margin-bottom: 8px;
+            color: #1a3d39;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #2d4040;
+            margin-bottom: 4px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #d8f0eb;
+            color: #0b554f;
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 2px 10px;
+            border-radius: 40px;
+            margin-left: 6px;
+            vertical-align: middle;
+        }
+
+        /* ---- 说明区/资料整理 ---- */
+        .info-block {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 28px 28px;
+            border: 1px solid #d0e6e1;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+        }
+
+        .info-block p {
+            margin-bottom: 12px;
+        }
+
+        .dot-list {
+            list-style: none;
+            padding: 0;
+            margin: 12px 0 4px;
+        }
+
+        .dot-list li {
+            padding: 6px 0 6px 24px;
+            position: relative;
+            font-size: 0.95rem;
+            color: #203a37;
+        }
+
+        .dot-list li::before {
+            content: "·";
+            position: absolute;
+            left: 6px;
+            color: #0f766e;
+            font-weight: 700;
+            font-size: 1.4rem;
+            line-height: 1;
+        }
+
+        /* ---- FAQ 摘要 ---- */
+        .faq-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .faq-item {
+            background: #f2faf8;
+            border-radius: 18px;
+            padding: 18px 20px;
+            border: 1px solid #d3e7e2;
+        }
+
+        .faq-item .q {
+            font-weight: 600;
+            color: #0f5a54;
+            display: block;
+            margin-bottom: 4px;
+            font-size: 0.98rem;
+        }
+
+        .faq-item .a {
+            font-size: 0.9rem;
+            color: #28443f;
+        }
+
+        /* ---- 底部 ---- */
+        footer {
+            background: #ecf6f3;
+            padding: 28px 0 32px;
+            margin-top: auto;
+            border-top: 1px solid #cde0db;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px 10px;
+        }
+
+        .footer-links small {
+            color: #46635e;
+            font-size: 0.8rem;
+        }
+
+        .footer-links a {
+            font-size: 0.9rem;
+        }
+
+        /* ---- 响应式 ---- */
+        @media (max-width: 780px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .grid-2col {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+            .faq-grid {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+            .hero {
+                padding: 40px 0 32px;
+            }
+            section {
+                padding: 32px 0;
+            }
+            .container {
+                padding: 0 18px;
+            }
+            .card {
+                padding: 20px 16px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 1.7rem;
+            }
+            .section-title {
+                font-size: 1.25rem;
+                padding-left: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- hero 区 -->
+    <header class="hero">
+        <div class="container">
+            <h1>加拿大28 · 资料整理</h1>
+            <p class="sub">围绕 <a href="https://main-pc28.com">加拿大28</a> 构建信息索引，聚合玩法说明、数据参考与常见资料，便于快速了解与对比。</p>
+            <span class="tagline">信息密度 · 客观索引</span>
+        </div>
+    </header>
+
+    <!-- 优势区：卡片网格 2x2 -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">资料索引优势</h2>
+            <div class="grid-2col">
+                <div class="card">
+                    <h3>📋 结构化梳理</h3>
+                    <p>将分散的规则、术语、版本说明按逻辑分类，减少重复查找。每个条目附带简要注释与关联参考。</p>
+                </div>
+                <div class="card">
+                    <h3>📊 数据参考</h3>
+                    <p>收录常见周期、历史区间示例与概率对照，便于横向比较，不做预测或承诺，仅做客观展示。</p>
+                </div>
+                <div class="card">
+                    <h3>📎 多源标注</h3>
+                    <p>链接与摘要均标记来源类别（官方说明 / 社区整理 / 历史记录），帮助判断信息侧重点。</p>
+                </div>
+                <div class="card">
+                    <h3>🧩 轻量化卡片</h3>
+                    <p>移动端优先的卡片布局，单列滚动无干扰。每个板块独立，可快速定位到所需条目。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 说明区：资料整理与信息索引 切入角度 -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">信息索引说明</h2>
+            <div class="info-block">
+                <p>本页定位为资料整理页面，围绕 <a href="https://main-pc28.com">加拿大28</a> 主题，将公开可查的规则说明、常见术语、版本演变以及概率参考进行分类汇总。</p>
+                <p>索引内容主要来自公开文档与社区讨论，经过格式统一与条目精简，方便快速查阅。不包含投资建议、收益保证或诱导性表述。</p>
+                <ul class="dot-list">
+                    <li><strong>规则类</strong> — 基础玩法、数字范围、组合方式、特殊情形说明（如和值、单双、组合）。</li>
+                    <li><strong>数据类</strong> — 历史开奖数字分布区间（示例性质）、组合概率理论值、常见遗漏统计思路。</li>
+                    <li><strong>术语类</strong> — 常用表述如“单双”、“大小”、“组合走势”等定义及参考场景。</li>
+                    <li><strong>环境类</strong> — 平台差异、刷新频率、历史版本调整说明（仅记录已确认信息）。</li>
+                </ul>
+                <p style="margin-top: 12px; font-size: 0.9rem; color: #3e5f5a;">提示：所有数据均为理论概率与历史示例，实际表现可能有波动。请理性参考，独立判断。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ 摘要区 4个问题 -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">常见问题摘要</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <span class="q">❓ 加拿大28的组合范围是什么？</span>
+                    <span class="a">数字范围 0–27，基于三个独立数字求和（每个数字 0–9）。常见组合分类包括单双、大小、和值及具体数字。</span>
+                </div>
+                <div class="faq-item">
+                    <span class="q">❓ 概率分布是否均匀？</span>
+                    <span class="a">理论概率呈近似正态分布，中间值（13,14）出现频率最高，两端 0、27 概率最低。具体数值可参考组合计数。</span>
+                </div>
+                <div class="faq-item">
+                    <span class="q">❓ 资料索引是否包含实时数据？</span>
+                    <span class="a">本页为静态资料说明，不包含实时接口。如需查看最新走势，建议参考 <a href="https://main-pc28.com">加拿大28</a> 页面提供的相关信息。</span>
+                </div>
+                <div class="faq-item">
+                    <span class="q">❓ 术语“组合”具体指什么？</span>
+                    <span class="a">“组合”指三个数字的加总结果，也可以用单双、大小、和值范围等维度描述。不同平台定义基本一致。</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部 -->
+    <footer>
+        <div class="container footer-links">
+            <div>
+                <a href="https://main-pc28.com">加拿大28</a>
+                <span style="margin: 0 8px; color: #8fb0aa;">·</span>
+                <a href="https://main-pc28.com" style="font-weight: 400;">加拿大28</a>
+            </div>
+            <small>信息整理 · 仅供学习参考 · 客观非引导</small>
+        </div>
+    </footer>
+
+</body>
+</html>
